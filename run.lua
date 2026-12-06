@@ -1,5 +1,5 @@
 -- NOTE: THIS FILE IS TOO BIG TO FIT IN ONE SCRIPT SO IT IS SPLIT UP IN THIS FOLDER, COPY EACH SCRIPT AFTER ANOTHER TO FORM THE FULL SCRIPT (EX: Split_1, then Split_2, then Split_3, etc.)-- Generated using RoadToGlory's Converter v1.1 (RoadToGlory#9879)
-if not game:GetService("Run Service").IsStudio then -- Checks if the game is in Studio
+if not game:GetService("RunService").IsStudio then -- Checks if the game is in Studio
 	game.CoreGui.TopBarApp.TopBarApp.Enabled = false; -- Disables Modern top bar to prioritize the one in the script
 end
 -- Instances:
